@@ -46,7 +46,7 @@ Se implementan y comparan al menos tres algoritmos de aprendizaje supervisado pa
 - Puntuación F1 (F1-score)
 - Matriz de confusión
 
-**Más información:** Código disponible en `proyecto_1.ipynb` y el documento en el repositorio.
+**Más información:** Código disponible en `proyecto_1.ipynb` y el documento en el repositorio disponibles en el siguiente [enlace](https://github.com/bryankamilx/Proyecto-1---BI).
 
 ---
 
