@@ -27,7 +27,7 @@ En esta sección se aborda el perfilamiento y análisis de calidad de los datos.
 - Normalización y vectorización de texto.
 - Creación de características adicionales para mejorar el modelo.
 
-**Más información:** Ver el código en `proyecto_1.ipynb` y el documento en el repositorio.
+**Más información:** Ver el código en `proyecto_1.ipynb` y el documento en el repositorio disponibles en el siguiente [enlace](https://github.com/bryankamilx/Proyecto-1---BI).
 
 ---
 
@@ -78,7 +78,7 @@ Se implementan y comparan al menos tres algoritmos de aprendizaje supervisado pa
 3. **Seguimiento semanal:** Revisión de avances y solución de bloqueos.
 4. **Cierre y evaluación:** Revisión final de resultados y mejoras futuras.
 
-**Más información:** Documentación en el reporte disponible en el repositorio.
+**Más información:** Documentación en el reporte disponible en el repositorio disponible en el siguiente [enlace](https://github.com/bryankamilx/Proyecto-1---BI).
 
 ---
 
@@ -90,4 +90,4 @@ Este documento proporciona una guía detallada sobre la primera etapa del proyec
 - Evaluar modelos adicionales con embeddings personalizados.
 - Ajustar hiperparámetros para mejorar rendimiento en predicciones.
 
-**Más información:** Documentación en el reporte disponible en el repositorio.
+**Más información:** Documentación en el reporte disponible en el siguiente [enlace](https://github.com/bryankamilx/Proyecto-1---BI).
