@@ -12,7 +12,7 @@ El proyecto se divide en dos etapas principales, cada una con objetivos específ
 ### Etapa 1: Construcción de Modelos de Analítica de Textos
 En esta primera etapa, el rol principal es el de un **científico de datos**. Se trabajará en la construcción de modelos analíticos para clasificar noticias falsas, teniendo en cuenta no solo el entrenamiento y evaluación de los modelos, sino también el entendimiento del negocio y de los datos utilizados. 
 
-**Más información:** [Wiki - Etapa 1](etapa 1.md)
+**Más información:** [Wiki - Etapa 1](wiki_etapa 1.md)
 
 ---
 
