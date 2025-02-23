@@ -37,8 +37,8 @@ Se implementan y comparan al menos tres algoritmos de aprendizaje supervisado pa
 
 ### **Algoritmos explorados:**
 1. **Naïve Bayes** - Modelo basado en probabilidades condicionales para clasificación de texto.
-2. **Random Forest** - Modelo basado en árboles de decisión para mejorar la predicción.
-3. **Transformers (BERT)** - Modelo de NLP basado en redes neuronales profundas.
+2. **Árboles de Decisión** - Modelo basado en árboles de decisión para clasificación de texto.
+3. **Gradiente estocástico** - Modelo basado en gradiente estocástico para clasificación de texto.
 
 ### **Métricas utilizadas:**
 - Precisión (Precision)
@@ -87,7 +87,5 @@ Este documento proporciona una guía detallada sobre la primera etapa del proyec
 
 **Recomendaciones para la siguiente etapa:**
 - Explorar más técnicas de preprocesamiento de texto.
-- Evaluar modelos adicionales con embeddings personalizados.
+- Evaluar modelos adicionales.
 - Ajustar hiperparámetros para mejorar rendimiento en predicciones.
-
-**Más información:** Documentación en el reporte disponible en el siguiente [enlace](https://github.com/bryankamilx/Proyecto-1---BI).
