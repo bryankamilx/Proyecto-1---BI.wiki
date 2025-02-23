@@ -60,7 +60,7 @@ Se implementan y comparan al menos tres algoritmos de aprendizaje supervisado pa
 
 **Más información:** Ver `proyecto_1.ipynb`, el documento en el repositorio y el archivo de salida `fake_news_test_withlabels.csv`.
 
-**Video explicativo:** Se encuentra disponible en el siguiente [enlace](https://www.youtube.com/watch?v=mw86DoznM7c)
+**Video explicativo:** Se encuentra disponible en el siguiente [enlace](https://www.youtube.com/watch?v=mw86DoznM7c),
  con un resumen del proyecto y sus hallazgos.
 
 ---
