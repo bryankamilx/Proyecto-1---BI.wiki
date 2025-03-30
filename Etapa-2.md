@@ -28,7 +28,7 @@ Para entrenar, ejecutar y desplegar el modelo analítico, se requieren los sigui
 
 ## Integración con la Organización  
 
-La aplicación se pondrá a disposición del usuario final a través de acceso web uso. Si la organización ya cuenta con un flujo de trabajo basado en análisis de texto, este se integrará en futuras iteraciones.  
+La aplicación se pondrá a disposición del usuario final a través de acceso web. Si la organización ya cuenta con un flujo de trabajo basado en análisis de texto, este se integrará en futuras iteraciones.  
 
 ## Riesgos para el Usuario Final  
 
