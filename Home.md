@@ -19,4 +19,4 @@ En esta primera etapa, el rol principal es el de un **científico de datos**. Se
 ### Etapa 2: Automatización y Uso de Modelos de Analítica de Textos
 En la segunda etapa, el rol principal cambia al de un **ingeniero de datos**. En esta fase, se desarrollará la aplicación que utilizará los modelos analíticos y se garantizará su correcto funcionamiento con nuevos datos en diferentes momentos del tiempo. 
 
-**Más información:** ¡Próximamente!
+**Más información:** [Wiki - Etapa 1](https://github.com/bryankamilx/Proyecto-1---BI/wiki/Etapa-1)
