@@ -11,7 +11,7 @@ Para este usuario, la existencia de la aplicación es crucial, ya que ayuda a de
 
 ## Desarrollo de la Aplicación  
 
-Se desarrolló una aplicación web/móvil utilizando [tecnologías utilizadas, por ejemplo, Vite React + TypeScript + FastAPI], que permite:  
+Se desarrolló una aplicación web/móvil utilizando  Vite React, TypeScript y FastAPI, que permite:  
 
 1. **Ingresar texto:** El usuario introduce el texto que desea analizar.  
 2. **Obtener predicciones:** La aplicación genera una predicción basada en el modelo analítico y muestra la probabilidad asociada.  
@@ -23,8 +23,8 @@ Se desarrolló una aplicación web/móvil utilizando [tecnologías utilizadas, p
 Para entrenar, ejecutar y desplegar el modelo analítico, se requieren los siguientes recursos:  
 
 - **Entrenamiento:** CPU local.
-- **Ejecución:** API FastAPI desplegada en un servidor con capacidad de procesamiento moderada (4 vCPUs, 16GB RAM).    
-- **Despliegue:** Frontend con Reactal.
+- **Ejecución:** API FastAPI en GitHub, cualquiera puede correrlo en su computadora local.    
+- **Despliegue:** Frontend con React en GitHub, cualquiera puede correrlo en su computadora local.
 
 ## Integración con la Organización  
 
