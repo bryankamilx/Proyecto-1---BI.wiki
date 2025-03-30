@@ -1,6 +1,6 @@
 # Desarrollo de la Aplicación y Justificación  
 
-La aplicación junto con una descripción más detallada de todo lo que se comenta acá, se encuentra disponible en el siguiente [enlace](https://github.com/bryankamilx/Proyecto1_etapa2/tree/main).
+La aplicación junto con un reporte más detallado de todo lo que se comenta acá, se encuentra disponible en el siguiente [enlace](https://github.com/bryankamilx/Proyecto1_etapa2/tree/main).
 
 ## Descripción del usuario y conexión con el proceso de negocio  
 
